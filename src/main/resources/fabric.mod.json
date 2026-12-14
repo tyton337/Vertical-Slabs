@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "vertical-slabs",
+	"version": "${version}",
+	"name": "Vertical Slabs",
+	"description": "Vertical Slabs dynamically adds vertical slab variants for all existing slab blocks in the game. They can be crafted using a single slab and can be used to craft that same slab back.",
+	"authors": [
+		"Tyton337"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/vertical_slabs/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tyton.vertical_slabs.VerticalSlabs"
+		],
+		"client": [
+			"com.tyton.vertical_slabs.VerticalSlabsClient"
+		],
+		"fabric-datagen": [
+			"com.tyton.vertical_slabs.VerticalSlabsDataGenerator"
+		]
+	},
+	"mixins": [
+		"vertical_slabs.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"brrp_v1": ">=1.0.0"
+	}
+}

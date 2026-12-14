@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.tyton.vertical_slabs.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"BlockStateTagMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
